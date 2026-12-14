@@ -18,14 +18,13 @@ Cybersecurity student at **Augusta University** | Assistant Cybersecurity Engine
 
 I’m a cybersecurity student and hands-on security engineer focused on **security operations, incident response, vulnerability management, infrastructure security, and defensive engineering**.
 
-At **SIEGE CyberOps**, I work with enterprise security platforms including **Microsoft Sentinel, Microsoft Defender, Tenable, ServiceNow, Cisco Umbrella, Absolute, CrowdStrike, and Splunk**. Outside of work and school, I build homelabs, compete in cybersecurity competitions, and experiment with software, XR, networking, and self-hosted infrastructure.
+At **SIEGE CyberOps**, I work with enterprise security platforms including **Microsoft Sentinel, Microsoft Defender, Tenable, and ServiceNow**. Outside of work and school, I build homelabs, compete in cybersecurity competitions, and experiment with software, XR, networking, and self-hosted infrastructure.
 
 - 🎓 **B.S. Cybersecurity — Augusta University**, expected **May 2027**
 - 🛡️ **Assistant Cybersecurity Engineer — SIEGE CyberOps**
 - 🔍 Interested in **SOC, DFIR, threat detection, vulnerability management, security engineering, and cloud/infrastructure security**
 - 🧪 Building and maintaining a **Proxmox-based home security lab**
-- 🏁 Competed in **NCAE Cyber Games, CPTC, CCDC, and HackGT 13**
-- 🚀 Preparing for **DOE CyberForce 2026**
+- 🏁 Competed in **NCAE Cyber Games, CPTC, and CCDC; built projects at HackGT 13 and SwampHacks XII**
 
 ---
 
@@ -38,17 +37,23 @@ At **SIEGE CyberOps**, I work with enterprise security platforms including **Mic
 - Investigate alerts in **Microsoft Sentinel** and **Microsoft Defender**, analyze logs, and escalate confirmed threats for containment.
 - Perform vulnerability assessments with **Tenable**, prioritize findings, and coordinate remediation with IT teams.
 - Manage **ServiceNow** security tickets involving VPN access, privileged accounts, and vulnerability remediation.
-- Support endpoint detection, network security, system hardening, patching, and security-control integration.
+- Integrate endpoint detection and response and network micro-segmentation; coordinate patch deployment, maintain audit trails, and meet SLAs.
 
 ---
 
 ## 🚀 Featured Projects
 
+### 🧩 RoomShift — SwampHacks XII (Oct 2026)
+**Project Lead / Integration / AI / Deployment**
+
+Led development of a cooperative mixed-reality puzzle game featuring private clues, phone-camera object scanning, and synchronized multiplayer puzzles. Integrated a React/TypeScript PWA, on-device object detection, and a Three.js facility with a server-authoritative game engine using Cloudflare Workers and Durable Objects.
+
+
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🥽 VR Teleport — HackGT 13
+### 🥽 VR Teleport (SIMULACRA) — HackGT 13
 Spatial telepresence prototype created at Georgia Tech using live stereoscopic video for desktop browsers and Meta Quest 3.
 
 **Tech:** React, Three.js, WebXR, WebRTC, Node.js, Express, Socket.IO, JWT, STUN/TURN
@@ -58,12 +63,8 @@ Spatial telepresence prototype created at Georgia Tech using live stereoscopic v
 </td>
 <td width="50%" valign="top">
 
-### 🎵 Nocturne
-An iPhone-first personal offline music player built with React Native and Expo.
-
-**Features:** local media import, offline playback, playlists, favorites, search, queue controls, background playback, lock-screen controls, persistent storage
-
-**Tech:** React Native, Expo, TypeScript, AsyncStorage
+### 🎵 Vibe
+A personal iOS music player focused on offline listening, background playback, playlists, queue management, and lock-screen controls.
 
 </td>
 </tr>
@@ -118,11 +119,6 @@ My personal cybersecurity portfolio showcasing experience, certifications, compe
 - Hardened hosts and implemented **Fail2Ban, rkhunter, and ClamAV**.
 - Investigated suspicious activity and documented remediation steps.
 
-### DOE CyberForce 2026
-**Preparing for Nov 2026**
-- Working with **Rocky Linux 9** backup services and an internal **Kali Linux** environment.
-- Preparing for a competition scenario involving critical infrastructure defense.
-
 ---
 
 ## 🎓 Certifications
@@ -153,13 +149,13 @@ My personal cybersecurity portfolio showcasing experience, certifications, compe
 `Fail2Ban` `rkhunter` `ClamAV` `Linux Hardening` `Patch Management` `Incident Response` `Vulnerability Management`
 
 ### Infrastructure & Networking
-`Proxmox` `Tailscale` `Virtualization` `TCP/IP` `IPv4/IPv6` `DNS` `Firewalls` `Samba` `Rocky Linux`
+`Proxmox` `Tailscale` `Virtualization` `TCP/IP` `IPv4/IPv6` `DNS` `Firewalls` `Samba` `DNS Filtering` `Network Troubleshooting`
 
 ### Development
 `Python` `JavaScript` `TypeScript` `Java` `SQL` `HTML` `CSS` `React` `React Native` `Node.js`
 
 ### Platforms
-`Windows 10/11` `Kali Linux` `Ubuntu` `Rocky Linux` `macOS` `Raspberry Pi`
+`Windows 10/11` `Kali Linux` `Ubuntu` `macOS` `Raspberry Pi`
 
 ---
 
