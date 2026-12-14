@@ -43,6 +43,13 @@ At **SIEGE CyberOps**, I work with enterprise security platforms including **Mic
 
 ## 🚀 Featured Projects
 
+### ⚙️ Terraform-Provisioned Proxmox Homelab
+Infrastructure as Code project automating the provisioning and lifecycle management of three Debian 12 virtual machines on Proxmox VE. Built reusable Terraform modules and Cloud-Init configurations, used dedicated API token authentication and SSH keys, and validated idempotency, drift detection and remediation, and teardown/recreation.
+
+**Stack:** Terraform, BPG Proxmox provider, Proxmox VE, Ubuntu Server, Debian 12, Cloud-Init, Tailscale, Git
+
+[View repository →](https://github.com/Jenil005/terraform-proxmox-homelab)
+
 ### 🧩 RoomShift — SwampHacks XII (Oct 2026)
 **Project Lead / Integration / AI / Deployment**
 
@@ -73,9 +80,9 @@ A personal iOS music player focused on offline listening, background playback, p
 <td width="50%" valign="top">
 
 ### 🏠 Home Security Lab
-A Proxmox-based homelab used for cybersecurity experimentation, virtualization, networking, and self-hosted services.
+Deployed a self-hosted Proxmox VE environment on dedicated hardware for enterprise infrastructure simulation, Linux virtual machines, LXC containers, cybersecurity testing, and network troubleshooting. Configured Tailscale for remote administration and Samba for local file sharing.
 
-**Stack:** Proxmox VE, Linux VMs, Tailscale, Jellyfin, Samba, virtualization, remote administration
+**Stack:** Proxmox VE, KVM, LXC, Linux, Tailscale, Samba
 
 </td>
 <td width="50%" valign="top">
@@ -86,6 +93,16 @@ My personal cybersecurity portfolio showcasing experience, certifications, compe
 **Tech:** HTML, CSS, JavaScript, GitHub Pages
 
 [Live Portfolio →](https://spyderhacker.tech) • [Repository →](https://github.com/Jenil005/Portfolio)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🎬 Self-Hosted Jellyfin Media Server
+Deployed Jellyfin in a Proxmox LXC container for personal media streaming. Configured local media sharing with Samba and worked on private remote access through Tailscale, including troubleshooting container connectivity and network bridges.
+
+**Stack:** Jellyfin, Proxmox LXC, Linux, Tailscale, Samba
 
 </td>
 </tr>
@@ -149,7 +166,7 @@ My personal cybersecurity portfolio showcasing experience, certifications, compe
 `Fail2Ban` `rkhunter` `ClamAV` `Linux Hardening` `Patch Management` `Incident Response` `Vulnerability Management`
 
 ### Infrastructure & Networking
-`Proxmox` `Tailscale` `Virtualization` `TCP/IP` `IPv4/IPv6` `DNS` `Firewalls` `Samba` `DNS Filtering` `Network Troubleshooting`
+`Terraform` `Infrastructure as Code` `Cloud-Init` `Proxmox` `KVM` `LXC` `Tailscale` `Virtualization` `TCP/IP` `IPv4/IPv6` `DNS` `Firewalls` `Samba` `DNS Filtering` `Network Troubleshooting`
 
 ### Development
 `Python` `JavaScript` `TypeScript` `Java` `SQL` `HTML` `CSS` `React` `React Native` `Node.js`
@@ -175,7 +192,8 @@ I enjoy working at the intersection of **technical execution, team leadership, c
 ## 🔭 What I’m Working On
 
 - 🛡️ Expanding my hands-on **SOC and DFIR** experience
-- 🧪 Growing my **Proxmox security homelab**
+- 🧪 Growing my **Proxmox security homelab** and improving Terraform infrastructure automation
+- 🎬 Maintaining my **self-hosted Jellyfin media server**
 - 🎵 Developing **Vibe**, my personal offline music player
 - 🌐 Improving my cybersecurity portfolio at **[spyderhacker.tech](https://spyderhacker.tech)**
 
