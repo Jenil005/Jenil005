@@ -55,6 +55,9 @@ Infrastructure as Code project automating the provisioning and lifecycle managem
 
 Led development of a cooperative mixed-reality puzzle game featuring private clues, phone-camera object scanning, and synchronized multiplayer puzzles. Integrated a React/TypeScript PWA, on-device object detection, and a Three.js facility with a server-authoritative game engine using Cloudflare Workers and Durable Objects.
 
+**Tech:** React, TypeScript, Three.js, computer vision, Cloudflare Workers, Durable Objects
+
+[View RoomShift on Devpost →](https://devpost.com/software/roomshift-0bgn94)
 
 <table>
 <tr>
@@ -110,7 +113,15 @@ Deployed Jellyfin in a Proxmox LXC container for personal media streaming. Confi
 
 ---
 
-## 🏆 Competitions & Technical Experience
+## 🏆 Hackathons, Competitions & Technical Experience
+
+### SwampHacks XII — RoomShift
+**Project Lead / Integration / AI / Deployment • Oct 2026**
+- Led the team in developing a cooperative mixed-reality multiplayer puzzle game.
+- Coordinated frontend and backend integration and integrated on-device object detection for phone-camera scanning.
+- Supported synchronized multiplayer gameplay and deployment using Cloudflare Workers and Durable Objects.
+
+[View project on Devpost →](https://devpost.com/software/roomshift-0bgn94)
 
 ### HackGT 13 — Georgia Tech
 **VR Teleport / SIMULACRA • Sep 2026**
