@@ -180,8 +180,7 @@ I enjoy working at the intersection of **technical execution, team leadership, c
 
 - 🛡️ Expanding my hands-on **SOC and DFIR** experience
 - 🧪 Growing my **Proxmox security homelab**
-- 🎵 Developing **Nocturne**, my personal offline music player
-- ⚡ Preparing infrastructure and defensive workflows for **DOE CyberForce 2026**
+- 🎵 Developing **Vibe**, my personal offline music player
 - 🌐 Improving my cybersecurity portfolio at **[spyderhacker.tech](https://spyderhacker.tech)**
 
 ---
